@@ -11,4 +11,4 @@ $${\color{#DB9A5D}she/ \space \color{#DB9A5D}they}$$
 
 ╰┈➤ [strawpage](https://zukiinherfrutigerera.straw.page)
 
-im still working on this ok
+![alt text](https://github.com/sunny-railway/Sunny-railway/blob/4ae8c935487ed48ff3749e7862bedaca18399570/b3d13e1b-e933-44c0-86d8-496c998320c1.gif)
