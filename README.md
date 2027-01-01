@@ -5,7 +5,6 @@
 
 $${\color{#0221B7}art \space \color{#0221B7}by \space \color{#0221B7}me}$$
 
-𝚉𝚞𝚔𝚒/𝙰𝚒𝚛𝚒𝚗/𝚗𝚒𝚔𝚔𝚒𝚎
-𝚂𝚑𝚎/𝚝𝚑𝚎𝚢
+##{\color{lightblue}zuki/ \space \color{lightblue}airin/ \space \color{lightblue}nikkie}$$
 
 ╰┈➤ [strawpage](https://zukiinherfrutigerera.straw.page)
