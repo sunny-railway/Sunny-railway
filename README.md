@@ -5,4 +5,4 @@
 
 $${\color{#0221B7}art \space \color{#0221B7}by \space \color{#0221B7}me}$$
 
-[strawpage](https://zukiinherfrutigerera.straw.page)
+╰┈➤ [strawpage]                         (https://zukiinherfrutigerera.straw.page)
