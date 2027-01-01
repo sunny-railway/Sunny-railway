@@ -33,5 +33,6 @@ I dont mind being covered but just dont do if I'm with a friend
 Do not copy ponies!
 
 Read my strawpage to know more about me!
-
+![alt text](https://github.com/sunny-railway/Sunny-railway/blob/ad1ea08aef0ed3b0f8d4d70321e78ab2e77566a5/b3d13e1b-e933-44c0-86d8-496c998320c1.gif)
+$${\color{lightblue}the \space \color{lightblue}end.}$$
 
