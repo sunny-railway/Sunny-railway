@@ -10,3 +10,5 @@ $${\color{lightblue}zuki/ \space \color{lightblue}airin/ \space \color{lightblue
 $${\color{#DB9A5D}she/ \space \color{#DB9A5D}they}$$
 
 ╰┈➤ [strawpage](https://zukiinherfrutigerera.straw.page)
+
+im still working on this ok
