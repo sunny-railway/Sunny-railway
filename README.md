@@ -21,9 +21,15 @@ $${\color{lightblue}sign \space \color{lightblue}these!!!}$$
 
 
 🌐 ⌗ C+h freely unless I'm with a friend 
+
 I'm not very social
+
 so probably don't interact unless compliments!
+
 or you are a friend of my friend
+
 I dont mind being covered but just dont do if I'm with a friend 
+
 Do not copy ponies!
+
 Read my strawpage to know more about me!
