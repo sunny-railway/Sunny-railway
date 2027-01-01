@@ -20,4 +20,10 @@ $${\color{lightblue}sign \space \color{lightblue}these!!!}$$
 ![alt texf](https://github.com/sunny-railway/Sunny-railway/blob/67c8b1325d4392e7873bef4479bd630db7911a68/Frutiger%20Aero%20GIF%20-%20Frutiger%20aero%20-%20Discover%20%26%20Share%20GIFs.gif)
 
 
-🌐 ⌗ C+h freely unless I'm with a friend  ︵ I'm not very social so probably don't interact unless compliments!  ︵ I dont mind being covered but just dont do if I'm with a friend ︵ Do not copy! ︵ Read my strawpage to know more about me!
+🌐 ⌗ C+h freely unless I'm with a friend 
+I'm not very social
+so probably don't interact unless compliments!
+or you are a friend of my friend
+I dont mind being covered but just dont do if I'm with a friend 
+Do not copy ponies!
+Read my strawpage to know more about me!
