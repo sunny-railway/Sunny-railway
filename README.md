@@ -12,3 +12,4 @@ $${\color{#DB9A5D}she/ \space \color{#DB9A5D}they}$$
 ╰┈➤ [strawpage](https://zukiinherfrutigerera.straw.page)
 
 
+![alt texf](https://github.com/sunny-railway/Sunny-railway/blob/67c8b1325d4392e7873bef4479bd630db7911a68/Frutiger%20Aero%20GIF%20-%20Frutiger%20aero%20-%20Discover%20%26%20Share%20GIFs.gif)
