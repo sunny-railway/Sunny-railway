@@ -5,6 +5,6 @@
 
 $${\color{#0221B7}art \space \color{#0221B7}by \space \color{#0221B7}me}$$
 
-##{\color{lightblue}zuki/ \space \color{lightblue}airin/ \space \color{lightblue}nikkie}$$
+$${\color{lightblue}zuki \space \color{lightblue}airin \space \color{lightblue}nikkie}$$
 
 ╰┈➤ [strawpage](https://zukiinherfrutigerera.straw.page)
